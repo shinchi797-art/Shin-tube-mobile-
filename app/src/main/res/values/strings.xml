@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shin Tube</string>
+    <string name="brand_shin">Shin</string>
+    <string name="brand_tube">Tube</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_trending">الأكثر رواجاً</string>
+    <string name="nav_shorts">شورتس</string>
+    <string name="nav_subscriptions">الاشتراكات</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_liked">أعجبني</string>
+    <string name="nav_watch_later">المشاهدة لاحقاً</string>
+    <string name="nav_messages">الرسائل</string>
+    <string name="nav_live">البث المباشر</string>
+    <string name="nav_stickers">ملصقات قناتي</string>
+    <string name="nav_studio">استوديو المحتوى</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="nav_admin">لوحة الإشراف الخارق</string>
+    <string name="search_placeholder">ابحث في يوتيوب و Shin Tube...</string>
+    <string name="sign_in">تسجيل الدخول</string>
+    <string name="sign_up">حساب جديد</string>
+    <string name="sign_out">تسجيل الخروج</string>
+    <string name="my_channel">قناتي</string>
+    <string name="upload_video">رفع فيديو</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="no_notifications">لا توجد إشعارات</string>
+    <string name="cd_app_logo">شعار Shin Tube</string>
+    <string name="cd_menu">القائمة الجانبية</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_verified">حساب موثق</string>
+    <string name="cd_notifications">الإشعارات</string>
+    <string name="cd_avatar">الصورة الشخصية</string>
+    <string name="cd_send">إرسال</string>
+    <string name="cd_attach_image">إرفاق صورة</string>
+    <string name="cd_attach_video">إرسال فيديو</string>
+    <string name="cd_stickers">ملصقات</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_share">مشاركة</string>
+    <string name="cd_like">إعجاب</string>
+    <string name="cd_dislike">لم يعجبني</string>
+    <string name="cd_watch_later">المشاهدة لاحقاً</string>
+</resources>
